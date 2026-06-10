@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f0e48707bf37a24186d42eee6928a1e, type: 3}
+  m_Name: Kitchen
+  m_EditorClassIdentifier: Assembly-CSharp::RoomData
+  roomName: Kitchen
+  roomBackground: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+  connectedRooms:
+  - {fileID: 11400000, guid: 9df891d602527c44cbdf95f0008f853c, type: 2}
+  charactersInRoom:
+  - characterName: Laura
+    openingFrames:
+    - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+      characterImage: {fileID: 6335263950370817065, guid: 8a802f98e6a04944cb31ffb39ad388c1, type: 3}
+      dialogueText: "Laura: \nOh, hello Mr. Photographer. Come to take a picture
+        of the family disaster?"
+    playerResponses:
+    - buttonText: Alfred is looking for the rings.
+      responseFrames:
+      - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+        characterImage: {fileID: 3243829192895508001, guid: cb0f27b3b185a094f87ace4d39821397, type: 3}
+        dialogueText: "Laura: \nThe rings? Hah! Probably vanished into thin air.
+          Just like my brother's sanity. Ask the Chef, he was hovering around."
+    - buttonText: Have you seen Johannes?
+      responseFrames:
+      - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+        characterImage: {fileID: 6335263950370817065, guid: 8a802f98e6a04944cb31ffb39ad388c1, type: 3}
+        dialogueText: "Laura: \nThe maid? She went to check on the youngest daughter.
+          Said she had a stomach ache. Convenient timing if you ask me."
+    closingFrames: []
+  - characterName: Vito
+    openingFrames:
+    - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+      characterImage: {fileID: 666339819278521525, guid: 4cd3b5ad8d8ee88488c01370391ad7be, type: 3}
+      dialogueText: 'Vito:
+
+        Hey, I just bake the cakes, kid. Don''t look
+        at me.'
+    playerResponses:
+    - buttonText: Where were you when the rings vanished?
+      responseFrames:
+      - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+        characterImage: {fileID: -4285073570707126159, guid: 9816e378375bdbb4a900762bd47539be, type: 3}
+        dialogueText: 'Vito:
+
+          I was right there frosting the second tier!
+          Ask anyone!'
+    - buttonText: Can I have a cupcake?
+      responseFrames:
+      - backgroundImage: {fileID: -7127815578132815392, guid: 637ba2063825d95458dd94a7e20a7c24, type: 3}
+        characterImage: {fileID: 4464813502681660235, guid: c9ebe06ff5a2cad4c976d32902764bb9, type: 3}
+        dialogueText: 'Vito:
+
+          Yeah sure, why not. Here you go.
+
+'
+    closingFrames: []

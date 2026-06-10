@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f0e48707bf37a24186d42eee6928a1e, type: 3}
+  m_Name: WeddingVenue
+  m_EditorClassIdentifier: Assembly-CSharp::RoomData
+  roomName: Wedding Venue
+  roomBackground: {fileID: -7454860377874263356, guid: 9a5f3eae5cf687647868545e21bf77de, type: 3}
+  connectedRooms:
+  - {fileID: 11400000, guid: a815215eda2602948b5b5ff5d4762b85, type: 2}
+  charactersInRoom: []

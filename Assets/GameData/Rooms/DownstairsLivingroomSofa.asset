@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3f0e48707bf37a24186d42eee6928a1e, type: 3}
+  m_Name: DownstairsLivingroomSofa
+  m_EditorClassIdentifier: Assembly-CSharp::RoomData
+  roomName: Livingroom Sofa
+  roomBackground: {fileID: -735845884158620852, guid: f978422d7f09d8044af699a939f0d9d0, type: 3}
+  connectedRooms:
+  - {fileID: 11400000, guid: f174a364e3b427644adcebc51276bb91, type: 2}
+  charactersInRoom: []
